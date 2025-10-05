@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="styles3.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2> Temperature Converter</h2>
+            <p class="subtitle">Convert Celsius, Fahrenheit, and Kelvin</p>
+
+            <label for="tempInput">Temperature Value</label>
+            <input type="number" id="tempInput" placeholder="Enter temperature" step="any">
+
+            <label for="unitSelect">Unit</label>
+            <select id="unitSelect">
+                <option value="c">Celsius (°C)</option>
+                <option value="f">Fahrenheit (°F)</option>
+                <option value="k">Kelvin (K)</option>
+            </select>
+
+            <button id="convertBtn">Convert Temperature</button>
+
+            <div id="errorBox" class="error-box"></div>
+            <div id="resultBox" class="result-box"></div>
+        </div>
+    </div>
+
+    <script src="script3.js"></script>
+</body>
+</html>
